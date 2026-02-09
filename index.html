@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chocolate Day Surprise 💖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SECTION 1: Landing -->
+<section class="section section1">
+  <h1 class="animated-text">Hey Cutie Pie! 💖</h1>
+  <p class="intro-text">I made something sweet just for you! 🍫✨</p>
+  <button onclick="scrollToSection(2)">Go to Wishes 🍫</button>
+  <div class="chocolate-hearts"></div>
+</section>
+
+<!-- SECTION 2: Wishes -->
+<section class="section section2" id="wishesSection">
+  <h2 class="section-title">Sweet Wishes 🥰</h2>
+  <div class="wishes" id="wishes">
+    <p>Happy Chocolate Day, Salina! 🍫💕</p>
+    <p>You make my life sweeter than chocolate 😘</p>
+    <p>Every day with you is special 💖</p>
+    <p>Suraj ❤️ Salina — Forever Together!</p>
+  </div>
+  <div class="small-images">
+    <img src="wishes1.jpg" alt="Chocolate 1">
+    <img src="wishes2.jpg" alt="Chocolate 2">
+    <img src="wishes3.jpg" alt="Chocolate 3">
+  </div>
+  <button onclick="scrollToSection(3)">Open Gift 🎁</button>
+</section>
+
+<!-- SECTION 3: Final Gift -->
+<section class="section section3" id="giftSection">
+  <h2 class="section-title">Your Chocolate Gift 🍫💖</h2>
+  <button id="openGiftBtn">Open Your Gift ❤️</button>
+  <div class="gift-container">
+    <p id="giftText"></p>
+    <div class="floating-chocolates"></div>
+    <div class="floating-hearts"></div>
+    <img src="chocolate.gif" alt="Chocolate GIF" class="chocolate-gif">
+  </div>
+  <audio id="song" src="song.mp3"></audio>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
